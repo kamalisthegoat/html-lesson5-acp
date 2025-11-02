@@ -1,0 +1,55 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="style.css">
+
+    </head>
+    <body>
+        <header>
+            <h1>Navigational link</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">home</a></li>
+                    <li><a href="#posts">posts</a></li>
+                    <li><a href="#contact">contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section>
+                <article>
+                    <h2>Facts about cats</h2>
+                    <p>
+                    It has a strong, flexible body, quick reflexes, and sharp teeth, and its night vision and sense of smell are well
+                    developed. It is a social species, but a solitary hunter and a crepuscular predator. Cat communication includes meowing,
+                    purring, trilling, hissing, growling, grunting, and body language.
+
+                    </p>
+                </article>
+                <aside>
+                    <P>
+                        A cat is a small, carnivorous, domestic mammal belonging to the Felidae family, which also includes lions and tigers.
+                        Known for being agile predators, domestic cats have sharp senses, retractable claws, and are valued by humans for
+                        companionship and their ability to control pests. They are characterized by a flexible body, quick reflexes, and keen
+                        night vision.
+                    </P>
+                </aside>
+            </section>
+            <figure>
+                <img src="cat.jpeg"/>
+                <figcaption>a nice and cute cat</figcaption>
+
+            </figure>
+            <audio control>
+                <source src="mixkit-cartoon-kitty-begging-meow-92.wav" type="audio/mp3">
+
+            </audio>
+            <video src="855282-hd_1280_720_25fps.mp4" controls></video>
+            <embed src="cat.gif"/>
+        </main>
+        <footer>
+            <p>contact me at +91 63611 58952</p>
+        </footer>
+    </body>
+</html>
